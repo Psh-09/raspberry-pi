@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>Light</title>
+    <style>
+        body {
+            text-align: center;
+        }
+        button:hover {
+            cursor: pointer;
+        }
+        button {
+            border-style: none;
+            border-radius: 2px;
+        }
+        #btn1 {
+            background-color: rgba(5, 87, 250, 0.823);
+        }
+        #btn2 {
+            background-color: rgba(32, 128, 0, 0.844);
+        }
+    </style>
+</head>
+<body>
+    <div>
+	<img id="lt" src="{{ url_for('static', filename='on.png') }}" width="100">
+        <p>
+        </p>
+        <button id="btn1">ON</button>
+        <button id="btn2">OFF</button>
+    </div>
+    <script src="{{ url_for('static', filename='index.js') }}" defer></script>
+</body>
+</html>
